@@ -1,0 +1,429 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+}
+
+body {
+    position: relative;
+   
+}
+a{
+    color: #5a6a8b;
+}
+.line {
+    font-size: 25px;
+    position: relative;
+
+}
+
+.line::after {
+    content: '';
+    width: 50px;
+    height: 4px;
+    background-color: #616979;
+    border-radius: 20px;
+    margin-top: 10px;
+    position: absolute;
+    top: 30px;
+    left: 30%;
+    margin-bottom: 10px;
+}
+
+button {
+    padding: 8px 10px;
+    background-color: #ffffff;
+    border: 1px solid #101828;
+    border-radius: 5px;
+
+}
+
+button:hover {
+    background-color: #101828;
+    cursor: pointer;
+    color: white;
+}
+.logo img{
+    width: 100px;
+}
+header {
+    background-color: #f4f4f4;
+    padding: 40px 18px;
+    height: 80px;
+    text-align: center;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.hlink {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.hlink div {
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+}
+
+main {
+    height: 460px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: center;
+    background-image: url(./assets/bg1.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+
+}
+
+.main-content {
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: start;
+    width: 100%;
+    height: 460px;
+    color: white;
+    background-color: rgba(0, 0, 0, 0.293);
+
+}
+
+main p {
+    margin-top: 20px;
+    font-size: 18px;
+}
+
+main h2 {
+    margin-top: 20px;
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+.services {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+}
+.service-card {
+    height: 200px;
+    width: 380px;
+    padding: 20px;
+    text-align: center;
+    position: relative;
+}
+.service-card:hover::after {
+    content: "";
+    width: 100%;
+    height: 2px;
+    background: #101828;
+    position: absolute;
+    bottom: 0;
+    right: 0;
+}
+.email{
+    position: relative;
+    color: #3a455c;
+}
+.email::after{
+    content: "";
+    height: 1px;
+    width: 105%;
+    background-color: #3a455c;
+    position: absolute;
+    top: 25px;
+    right: -5px;
+}
+.about {
+    padding: 40px 80px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+}
+
+.about-content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.quote {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 300px;
+    background-image: url(./assets/blue-bg-xVWGj1H-.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+.quote-content {
+    font-size: 18px;
+    text-align: center;
+    color: white;
+}
+
+.icons {
+    font-size: 25px;
+    padding: 15px;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    gap: 40px;
+}
+
+.icons::before {
+    content: "";
+    width: 100%;
+    height: 1px;
+    background-color: #101828;
+    position: absolute;
+    top: 0;
+}
+
+.icons div:first-child::after {
+ content: "";
+    height: 100%;
+    width: 0;             
+    border-right: 1px dashed #101828;
+    position: absolute;
+    top: 0;
+    right: 210px;
+}
+
+.icons div:first-child::before {
+    content: "";
+    height: 100%;
+    width: 0;
+   border-right: 1px dashed #101828;
+    position: absolute;
+    top: 0px;
+    right: 90px;
+}
+
+.quote button {
+    background-color: #1a2742;
+    color: #f4f4f4;
+    margin-top: 10px;
+}
+
+.quote button:hover {
+    background-color: #101828;
+    color: #f4f4f4;
+    margin-top: 10px;
+}
+
+
+footer {
+    height: 200px;
+    background-color: #101828;
+    color: #f4f4f4;
+    padding-top: 30px;
+
+}
+
+
+.services-content {
+    height: 70%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    margin: 50px auto;
+}
+
+.cards {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: auto 200px;
+}
+
+.card {
+    display: flex;
+    border: 1px solid rgba(128, 128, 128, 0.485);
+    box-shadow: 2px 2px 6px rgba(128, 128, 128, 0.401);
+}
+
+.card div {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    padding: 20px;
+
+}
+
+
+.team{
+    background-color: #f6f3f4;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    gap: 30px;
+}
+.team-cards{
+    display: flex;
+    gap: 12px;
+}
+.team-card img{
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+}
+.team-card{
+    background-color: #3a455c;
+    color: #d1d5dc;
+    border-radius: 100px 100px 0px 0px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    padding: 10px;
+    text-align: center;
+
+
+}
+
+.footer-content {
+
+    display: flex;
+    justify-content: space-around;
+
+}
+
+.allrigths {
+    margin-top: 18px;
+    margin-bottom: 200px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.allrigths hr {
+    margin: 20px auto;
+    width: 80%;
+    height: 1px;
+    background-color: #616979;
+    border: none;
+
+}
+
+
+/* =============اضاف يو يوم الاحد 30 نوفمبر ==============*/
+
+
+
+
+
+
+
+
+
+
+@media (max-width: 768px) {
+  
+    header {
+        gap: 20px;
+        padding: 20px;
+        justify-content: center;
+    }
+
+    .hlink {
+        display: none;
+    }
+
+
+    .main-content {
+        align-items: center;
+        text-align: center;
+    }
+
+    .services {
+        flex-direction: row;
+    }
+
+    .service-card {
+        width: 90%;
+        height: auto;
+    }
+
+    .about {
+        flex-direction: column;
+        padding: 20px;
+        text-align: center;
+    }
+
+    .about img {
+        width: 100%;
+        max-width: 350px;
+    }
+
+    .icons {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .icons div:first-child::after,
+    .icons div:first-child::before {
+        display: none;
+    }
+
+    .cards {
+        margin: 40px 20px;
+    }
+
+    .card {
+        width: 90%;
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .team-cards {
+        flex-direction: column;
+    }
+
+    footer {
+        text-align: center;
+        height: auto;
+        padding: 20px 0;
+    }
+
+    .footer-content {
+        flex-direction: column;
+        gap: 20px;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
